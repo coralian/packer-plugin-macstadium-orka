@@ -77,6 +77,8 @@ type VirtualMachineInstanceStatus struct {
 	NodeName string `json:"nodeName"`
 	// The IP of the OrkaNode on which the VirtualMachineInstance is running
 	HostIP string `json:"hostIP"`
+	// The IP address of the VirtualMachineInstance (used in bridged networking mode)
+	IP string `json:"ip,omitempty"`
 	// The SSH port assigned to the VirtualMachineInstance
 	SSHPort *int `json:"sshPort,omitempty"`
 	// The VNC port assigned to the VirtualMachineInstance

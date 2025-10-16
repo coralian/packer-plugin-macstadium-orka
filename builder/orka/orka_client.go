@@ -146,7 +146,7 @@ func (c *RealOrkaClient) waitForVm(ctx context.Context, namespace, name string, 
 			vmi := event.Object.(*orkav1.VirtualMachineInstance)
 
 			if vmi.Status.Phase == orkav1.VMRunning {
-				return vmi.Status.HostIP, *vmi.Status.SSHPort, nil
+				return vmi.Status.IP, *vmi.Status.SSHPort, nil
 			}
 
 			if vmi.Status.Phase == orkav1.VMFailed {
